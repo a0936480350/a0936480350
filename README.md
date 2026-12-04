@@ -18,7 +18,7 @@
 
 全端工程師 + **10 年音樂老師** + **6 年日本與在台日商業務** + **吉他教材作者（2 本已出版）**  
 主力 C# / ASP.NET Core / SQL Server，擅長把真實業務需求變成可上線、可長期營運的產品。  
-2026 年 8月起延伸到 **iOS（Swift + Vision）** 與 **瀏覽器端訊號處理**，做「用鏡頭與麥克風即時判斷動作對錯」的教學工具。
+2026 年 8月起延伸到 **iOS（Swift + Vision）** 與 **瀏覽器端訊號處理**，做「用鏡頭與麥克風即時判斷動作對錯」的教學工具；12 月起嘗試 **AI 眼鏡（Flutter + Lua）**。
 
 ![C#](https://img.shields.io/badge/C%23_12-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -30,6 +30,8 @@
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift_5-FA7343?style=flat-square&logo=swift&logoColor=white)
 ![Vision](https://img.shields.io/badge/Apple_Vision-000000?style=flat-square&logo=apple&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua_5.4-2C2D72?style=flat-square&logo=lua&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
 ![Web Audio](https://img.shields.io/badge/Web_Audio_API-FF6F00?style=flat-square&logo=javascript&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white)
@@ -146,6 +148,26 @@ DSP 核心是純函式，不碰 DOM 也不碰麥克風。測試用**合成音**�
 
 **⚠️ 也寫清楚它做不到什麼：** 分不出把位與轉位、某些和弦（如 Asus4 與 Dsus2）音級完全相同原理上不可分、
 視覺分不出「按下去」與「懸空」。這些不是還沒做，是用這個方法做不到 —— 與其假裝會，不如講明白。
+
+---
+
+### 👓 [Halo AI Glasses — 看見 → 問 AI → 鏡片顯示](https://github.com/a0936480350/halo-ai-glasses) · Flutter + Lua · 開發中
+
+**🎬 [示範影片（50 秒，模擬器自動操作全部功能）](https://github.com/a0936480350/halo-ai-glasses/blob/main/docs/demo.mp4)**
+
+Brilliant Labs Halo 開源 AI 眼鏡的興趣專案：按一下眼鏡按鈕拍照，交給 AI 描述或翻譯，答案直接顯示在鏡片上。
+眼鏡還沒到貨，先用官方模擬器把整套互動做完、測完。
+
+**🛠️ 技術棧：** Flutter / Dart（iOS）· Lua 5.4（眼鏡端，Zephyr OS）· BLE 自訂訊息協定 · Python（halo-emulator 模擬與自動測試）· Claude API（可切換，預設假資料）
+
+**✨ 幾個刻意的設計：**
+- **眼鏡只當配件** —— 眼鏡不能上網、記憶體很小，邏輯全放手機；眼鏡只負責拍照、畫畫面、回報按鈕 / 點鏡腳 / 頭部角度
+- **中文顯示** —— 眼鏡內建字型只有英文，改由手機把文字畫成圖片、一行一張用藍牙傳過去
+- **圓形鏡片排版** —— 官方排版從圓頂最窄處開始，短句會被切碎；改成自動找「行數最少、最置中」的排法
+- **不打擾的互動** —— 低頭先藏起答案、抬頭再出現；長答案點鏡腳翻頁；閒置自動變待機畫面（時間 / 模式 / 電量）
+- **沒有硬體也能驗證** —— 電腦假裝成手機跟模擬器跑完整流程，一行指令自動操作一輪並截圖、錄示範影片
+
+**⚠️ 目前狀態：** 只在模擬器驗證過；AI 先用假資料（供應商未定）；低頭角度門檻要等實機校正。
 
 ---
 
@@ -290,6 +312,8 @@ DSP 核心是純函式，不碰 DOM 也不碰麥克風。測試用**合成音**�
 - **Apple Vision** — `VNDetectHumanBodyPoseRequest` 骨架偵測、on-device 推論、每點 confidence 處理遮擋
 - **AVSpeechSynthesizer** — 語音教練提示
 - **My Mac (Designed for iPad)** — Apple Silicon 上直接跑 iOS target（模擬器的 `AVCaptureDevice` 一律回 nil，相機測不了）
+- **Flutter / Dart** — 穿戴裝置的手機端 App，BLE 連線、非同步訊息串流（Halo AI Glasses）
+- **智慧眼鏡** — 眼鏡端 Lua 事件迴圈、自訂藍牙訊息協定、IMU 頭部手勢、圓形顯示器排版
 
 ### 電腦視覺 / 音訊訊號處理
 
@@ -374,6 +398,7 @@ DSP 核心是純函式，不碰 DOM 也不碰麥克風。測試用**合成音**�
 | E2E 自動化測試 | MiniERP (Playwright) |
 | SQL Server 預存程序 / 交易 | MiniERP |
 | 純前端零後端 | Guitar Coach (GitHub Pages) |
+| 穿戴裝置 / 智慧眼鏡 | Halo AI Glasses (Flutter + Lua + BLE) |
 | 程式化出版 | 吉他教材書（Python 產生譜例 + 自動驗證） |
 | LLM API 串接 | Nihon-Dev (Gemini API) |
 
@@ -411,4 +436,4 @@ DSP 核心是純函式，不碰 DOM 也不碰麥克風。測試用**合成音**�
 
 ⭐ 如果你覺得 LeadFlow 或 DevLearn 有幫助，歡迎在 GitHub 給個 Star！
 
-<sub>📝 最後更新 2026-11-25 · 新增 AI × Idea × Know-how、已出版音樂著作（博客來）、AI 協作與 AI 應用</sub>
+<sub>📝 最後更新 2026-12-04 · 新增 Halo AI Glasses（AI 眼鏡，Flutter + Lua）</sub>
