@@ -171,6 +171,22 @@ Brilliant Labs Halo 開源 AI 眼鏡的興趣專案：按一下眼鏡按鈕拍�
 
 ---
 
+### 📚 [TOEIC Learning — ChatGPT × Claude 雙 AI 協作學英文](https://github.com/a0936480350/TOEIC-Learning) · 進行中
+
+每天 20 分鐘：**ChatGPT 用語音教聽說、Claude 教讀寫與文法**，兩個 AI 共用同一個 GitHub repo 當「學習資料庫」——
+單字庫、錯誤庫、每日紀錄、每週評估全部版本控管，學習過程本身就是一連串 commit。
+
+**🧩 系統設計：**
+- **規範與進度分離** —— `AGENTS.md` 是所有 AI 共讀的靜態規範，`progress.md` 是唯一的動態進度來源，兩個 AI 不會各記一套
+- **錯誤互相轉成教材** —— 口說犯的錯，Claude 做成文法題；文法犯的錯，ChatGPT 拿去練口說
+- **間隔複習** —— Day 0 → 1 → 3 → 7 → 14 → 30；單字熟練度分聽 / 說 / 讀各自評分，不拿閱讀成績推定口說
+- **誠實記錄** —— 還沒評估的技能標 N/A 不當 0 分、模擬題正確率不換算成正式分數、沒推成功就不能說已推
+- **跟 LeadFlow 同一套協作方式** —— 用 repo 當 AI agent 之間的交接介面，人不用在中間轉述
+
+**🎯 目標：** TOEIC 500 → 650 → 800，以及能自然用英文溝通。2026-12 建立，已完成基準評估。
+
+---
+
 ### 📦 [MiniERP — 前後端分離進銷存系統](https://drive.google.com/file/d/1KUesihFiWWZQ7r_gwuo4S2xW3K5p8uAv/view) · Web API + Vue 3 · Playwright E2E
 
 **🎬 [Playwright 自動化操作影片（58 秒，全程沒有人工點擊）](https://drive.google.com/file/d/1KUesihFiWWZQ7r_gwuo4S2xW3K5p8uAv/view)**　·　原始碼整理中，近期公開
@@ -260,6 +276,26 @@ Brilliant Labs Halo 開源 AI 眼鏡的興趣專案：按一下眼鏡按鈕拍�
 - 🚗 [CarMaintenanceApp](https://github.com/a0936480350/CarMaintenanceApp) — WPF 桌面應用，車輛保養紀錄管理，前後台分離 + Bluetooth 硬體整合
 - 🎸 [GuitarSurvey](https://github.com/a0936480350/GuitarSurvey) — ASP.NET Core Razor Pages，吉他課程報名問卷
 - 🇯🇵 [JapaneseGames](https://github.com/a0936480350/JapaneseGames) — WinForms 日文學習小遊戲兩款
+
+---
+
+## 🔭 未來規劃：把英文學習帶進 AI 眼鏡
+
+[TOEIC Learning](https://github.com/a0936480350/TOEIC-Learning) 和 [Halo AI Glasses](https://github.com/a0936480350/halo-ai-glasses) 現在是兩個獨立專案，下一步是把它們接起來 ——
+**不是坐在桌前做題目，而是在真實生活裡、看到什麼就學什麼。**
+
+| 階段 | 在眼鏡上做什麼 | 接上哪些現有成果 |
+|---|---|---|
+| 1️⃣ 看到就學 | 拍到英文招牌、菜單、文件 → 鏡片顯示中文翻譯，再挑 1 個多益高頻字 → 自動存進單字庫（標記「眼鏡收集」） | Halo 的翻譯模式 + TOEIC 的 `vocabulary.csv` |
+| 2️⃣ 走路複習 | 今天到期該複習的單字在待機畫面輪播；點鏡腳翻面看意思、點兩下表示忘了 → 回寫熟練度、自動調整下次複習日 | Halo 的待機畫面與點鏡腳手勢 + 間隔複習規則 |
+| 3️⃣ 隨身聽說 | 骨傳導耳機播多益聽力短句，麥克風錄下你的回答 → AI 糾錯 → 錯誤寫進錯誤庫，隔天的 Claude / ChatGPT 課程接著補強 | Halo 的雙麥克風與骨傳導喇叭 + 錯誤庫與雙 AI 分工 |
+
+**沿用的設計原則：**
+- **鏡片上一次只放一件事** —— 一個字、一句翻譯；詳細解析留給手機和每日課程（ElasticBandCoach「一次只講一句話」的經驗）
+- **眼鏡只當配件** —— 學習資料仍然只有 GitHub repo 這一份，眼鏡、ChatGPT、Claude 都讀寫同一套紀錄
+- **誠實記錄** —— 眼鏡上收集的字和作答結果照實寫入，不美化、不換算分數
+
+**進度：** 眼鏡尚未到貨，以上是規劃；第 1 階段會先在模擬器上實作。
 
 ---
 
@@ -399,6 +435,7 @@ Brilliant Labs Halo 開源 AI 眼鏡的興趣專案：按一下眼鏡按鈕拍�
 | SQL Server 預存程序 / 交易 | MiniERP |
 | 純前端零後端 | Guitar Coach (GitHub Pages) |
 | 穿戴裝置 / 智慧眼鏡 | Halo AI Glasses (Flutter + Lua + BLE) |
+| 多 AI 協作系統 | TOEIC Learning (ChatGPT × Claude 共用 repo) · LeadFlow (Claude + Codex) |
 | 程式化出版 | 吉他教材書（Python 產生譜例 + 自動驗證） |
 | LLM API 串接 | Nihon-Dev (Gemini API) |
 
@@ -421,6 +458,7 @@ Brilliant Labs Halo 開源 AI 眼鏡的興趣專案：按一下眼鏡按鈕拍�
 開箱即用），**而是「什麼角度算錯、錯了要講哪一句」** —— 那需要領域教學經驗，不是寫程式能生出來的。
 
 **目前自學中：** RAG（檢索增強生成）、向量資料庫、模型訓練基礎理論 — 還在打底階段，尚未有正式上線的 LLM/RAG 產品。
+英文則用自己設計的 [TOEIC Learning](https://github.com/a0936480350/TOEIC-Learning) 系統每天 20 分鐘累積，目標 TOEIC 800。
 
 ---
 
@@ -436,4 +474,4 @@ Brilliant Labs Halo 開源 AI 眼鏡的興趣專案：按一下眼鏡按鈕拍�
 
 ⭐ 如果你覺得 LeadFlow 或 DevLearn 有幫助，歡迎在 GitHub 給個 Star！
 
-<sub>📝 最後更新 2026-12-04 · 新增 Halo AI Glasses（AI 眼鏡，Flutter + Lua）</sub>
+<sub>📝 最後更新 2026-12-04 · 新增 Halo AI Glasses（AI 眼鏡）、TOEIC Learning（雙 AI 學英文）、未來規劃</sub>
