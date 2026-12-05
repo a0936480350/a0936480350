@@ -16,9 +16,21 @@
 
 ## 👋 Hi, I'm Mike
 
-全端工程師 + **10 年音樂老師** + **6 年日本與在台日商業務** + **吉他教材作者（2 本已出版）**  
-主力 C# / ASP.NET Core / SQL Server，擅長把真實業務需求變成可上線、可長期營運的產品。  
-2026 年 8月起延伸到 **iOS（Swift + Vision）** 與 **瀏覽器端訊號處理**，做「用鏡頭與麥克風即時判斷動作對錯」的教學工具；12 月起嘗試 **AI 眼鏡（Flutter + Lua）**。
+軟體工程師、音樂老師，也是吉他教材作者。多年音樂教學與日本業務經驗，讓我習慣從人的需求出發，做出能實際使用的工具。
+
+主要使用 C# / .NET，也探索 iOS、音訊辨識與智慧眼鏡。開發時運用 AI 協作，並由自己負責產品方向、重要判斷與成果驗收。
+
+## 精選作品
+
+| 作品 | 想解決的問題 | 看作品 |
+|---|---|---|
+| **LeadFlow** | 幫助教室整理招生、排課與教務工作 | [產品官網](https://leadflow-mike-tw.azurewebsites.net/) · 原始碼私有 |
+| **Guitar Coach** | 讓學生獨自練琴時，也能得到聲音與練習回饋 | [線上體驗](https://a0936480350.github.io/guitar-coach/) · [程式碼](https://github.com/a0936480350/guitar-coach) |
+| **Halo AI Glasses** | 探索用智慧眼鏡把日常場景變成英文學習機會 | [模擬器示範與程式碼](https://github.com/a0936480350/halo-ai-glasses) · 實機待驗證 |
+
+<details>
+<summary>使用的技術與工具</summary>
+
 
 ![C#](https://img.shields.io/badge/C%23_12-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -42,6 +54,8 @@
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</details>
 
 ---
 
