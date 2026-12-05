@@ -22,11 +22,21 @@
 
 ## 精選作品
 
+### 產品與技術
+
 | 作品 | 想解決的問題 | 看作品 |
 |---|---|---|
 | **LeadFlow** | 幫助教室整理招生、排課與教務工作 | [產品官網](https://leadflow-mike-tw.azurewebsites.net/) · 原始碼私有 |
 | **Guitar Coach** | 讓學生獨自練琴時，也能得到聲音與練習回饋 | [線上體驗](https://a0936480350.github.io/guitar-coach/) · [程式碼](https://github.com/a0936480350/guitar-coach) |
 | **Halo AI Glasses** | 探索用智慧眼鏡把日常場景變成英文學習機會 | [模擬器示範與程式碼](https://github.com/a0936480350/halo-ai-glasses) · 實機待驗證 |
+
+### 學習與協作
+
+| 作品 | 想解決的問題 | 看作品 |
+|---|---|---|
+| **DevLearn** | 整理程式學習內容，讓讀者透過教學與互動練習 | [學習平台](https://devlearn-dotnet.azurewebsites.net/) · [程式碼](https://github.com/a0936480350/DevLearn) |
+| **TOEIC Learning** | 讓不同 AI 共用學習紀錄，串起聽說讀寫與複習 | [專案介紹](https://github.com/a0936480350/TOEIC-Learning) |
+| **Xian Knowledge OS** | 整理跨裝置、跨專案的知識、決策與 AI 交接方式 | 個人使用 · 詳細介紹見下方 |
 
 <details>
 <summary>使用的技術與工具</summary>
