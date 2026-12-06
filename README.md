@@ -36,6 +36,8 @@
 |---|---|---|
 | **DevLearn** | 整理程式學習內容，讓讀者透過教學與互動練習 | [學習平台](https://devlearn-dotnet.azurewebsites.net/) · [程式碼](https://github.com/a0936480350/DevLearn) |
 | **TOEIC Learning** | 讓不同 AI 共用學習紀錄，串起聽說讀寫與複習 | [專案介紹](https://github.com/a0936480350/TOEIC-Learning) |
+| **AI Research Learning** | 從 AI 基礎、隱私與研究方法開始，持續整理學習紀錄 | [專案介紹](https://github.com/a0936480350/AI-Research-Learning) · 起步中 |
+| **Music Practice Journal** | 探索音樂練習觀察與負責任的知識交流 | [專案介紹](https://github.com/a0936480350/Musician-Focal-Dystonia-Journal) · 起步中 |
 | **Xian Knowledge OS** | 整理跨裝置、跨專案的知識、決策與 AI 交接方式 | 個人使用 · 詳細介紹見下方 |
 
 <details>
@@ -397,7 +399,7 @@ Xian Knowledge OS
 - **LLM API 串接** — Google Gemini API，多模型 quota 用完自動切換、依付費方案限流（Nihon-Dev）
 - **MCP / 工具串接** — 讓 AI agent 直接操作 Google Drive、Gmail、GitHub、瀏覽器，做檔案歸檔、上傳、整理
 - **瀏覽器自動化** — Playwright 腳本操作整個系統流程並錄影（MiniERP）
-- **AI 音樂** — Suno AI 創作與發行專輯；用 basic-pitch 把 MP3 轉成吉他譜（GP5）做練習曲
+- **AI 音樂** — Suno AI 創作與發行專輯；探索用 Basic Pitch 將音訊轉成 MIDI 草稿，供後續人工檢查與整理
 - **Prompt 與工作流程標準化** — 共用的 prompt 範本、決策記錄（ADR）、跨專案經驗庫（Xian Knowledge OS）
 
 ### 架構思維
@@ -501,4 +503,4 @@ Xian Knowledge OS
 
 ⭐ 如果你覺得 LeadFlow 或 DevLearn 有幫助，歡迎在 GitHub 給個 Star！
 
-<sub>📝 最後更新 2026-12-05 · Halo AI Glasses 未來規劃三個階段都已在模擬器完成（看到就學、走路複習、隨身聽說）</sub>
+<sub>📝 最後更新 2026-12-06 · 新增 AI 學習與音樂練習觀察專案；Halo AI Glasses 仍待實機驗證</sub>
