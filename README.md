@@ -34,7 +34,7 @@
 
 | 作品 | 想解決的問題 | 看作品 |
 |---|---|---|
-| **DevLearn** | 整理程式學習內容，讓讀者透過教學與互動練習 | [學習平台](https://devlearn-dotnet.azurewebsites.net/) · [程式碼](https://github.com/a0936480350/DevLearn) |
+| **DevLearn** | 整理程式學習內容，讓讀者透過教學與互動練習 | [學習平台](https://devlearn-dotnet.azurewebsites.net/) |
 | **TOEIC Learning** | 讓不同 AI 共用學習紀錄，串起聽說讀寫與複習 | [專案介紹](https://github.com/a0936480350/TOEIC-Learning) |
 | **AI Research Learning** | 從 AI 基礎、隱私與研究方法開始，持續整理學習紀錄 | [專案介紹](https://github.com/a0936480350/AI-Research-Learning) · 起步中 |
 | **Music Practice Journal** | 探索音樂練習觀察與負責任的知識交流 | [專案介紹](https://github.com/a0936480350/Musician-Focal-Dystonia-Journal) · 起步中 |
@@ -235,7 +235,7 @@ Brilliant Labs Halo 開源 AI 眼鏡的興趣專案：按一下眼鏡按鈕拍�
 **🧪 測試：** 27 項 API 冒煙測試 · Playwright 端對端腳本跑完整流程並自動錄影（每一步都等畫面出現預期結果才往下走）
 
 ---
-### ⭐ [DevLearn — 程式設計學習平台](https://github.com/a0936480350/DevLearn)
+### ⭐ DevLearn — 程式設計學習平台
 
 232 章教學、8 款遊戲化學習、老師媒合、即時聊天、AI 輔助開發。一個人獨立開發 1 個月。
 
